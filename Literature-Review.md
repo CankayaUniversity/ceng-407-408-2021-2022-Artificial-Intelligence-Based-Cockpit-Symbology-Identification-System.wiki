@@ -3,7 +3,7 @@
 * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review#abstract)
 * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review#introduction)
 * [Related Works](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review#related-works)
-
+* [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review#conclusion)
 
 
 
@@ -74,6 +74,10 @@ Another one is Post processing, which are two types of post processing, one of t
 OCR is an abbreviation of the word optics for this system for the recognition of hand-written characters. The main purpose of the OCR system is to try to simulate human reading systems.
 Moreover, the article describes the structure of the algorithm used in the neural network part of the proposed algorithm in the winter. As a result, 100% accuracy is achieved with OCR in the neural network proposed in the article
 
+
+## Conclusion
+
+Automated identification and verification of displayed symbols is a very promising and a needed field as it can provide a significant reduction in manual effort, needed time and error rate. The project we have proposed aims to detect symbols, label the state of the detected symbol and compare the label with the expected response to generate an error percentage with the studies of deep learning and image processing. In the scope of this project, we will mainly focus on the detection and the identification of symbols first. There are many technologies and projects that were done by using these technologies as touched upon in this literature review.  We believe removing the limitations of manual systems and having an automated identification/verification system, especially when the values are as sensitive as in aircrafts, is crucial. We aim to contribute to this automation process with our project.
 
 
 
