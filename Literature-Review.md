@@ -4,6 +4,7 @@
 * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review#introduction)
 * [Related Works](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review#related-works)
 * [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review#conclusion)
+* [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review#references)
 
 
 
@@ -80,6 +81,47 @@ Moreover, the article describes the structure of the algorithm used in the neura
 Automated identification and verification of displayed symbols is a very promising and a needed field as it can provide a significant reduction in manual effort, needed time and error rate. The project we have proposed aims to detect symbols, label the state of the detected symbol and compare the label with the expected response to generate an error percentage with the studies of deep learning and image processing. In the scope of this project, we will mainly focus on the detection and the identification of symbols first. There are many technologies and projects that were done by using these technologies as touched upon in this literature review.  We believe removing the limitations of manual systems and having an automated identification/verification system, especially when the values are as sensitive as in aircrafts, is crucial. We aim to contribute to this automation process with our project.
 
 
+## References
+
+[1] Girshick, R., Donahue, J., Darrell, T., &amp; Malik, J. (2014). Rich feature hierarchies for accurate object detection and semantic segmentation. 2014 IEEE Conference on Computer Vision and Pattern Recognition. https://doi.org/10.1109/cvpr.2014.81
+
+[2] Girshick, R. (2015). Fast R-CNN. 2015 IEEE International Conference on Computer Vision (ICCV). https://doi.org/10.1109/iccv.2015.169
+
+[3] Ren, S., He, K., Girshick, R., &amp; Sun, J. (2017). Faster R-CNN: Towards real-time object detection with region proposal networks. IEEE Transactions on Pattern Analysis and Machine Intelligence, 39(6), 1137–1149. https://doi.org/10.1109/tpami.2016.2577031
+
+[4] Liu, W., Anguelov, D., Erhan, D., Szegedy, C., Reed, S., Fu, C.-Y., &amp; Berg, A. C. (2016). SSD: Single shot multibox detector. Computer Vision – ECCV 2016, 21–37. https://doi.org/10.1007/978-3-319-46448-0_2
+
+[5] Redmon, J., Divvala, S., Girshick, R., &amp; Farhadi, A. (2016). You only look once: Unified, real-time object detection. 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR). https://doi.org/10.1109/cvpr.2016.91
+
+[6] Pal, D., Alladi, A., Pothireddy, Y., & Koilpillai, G. (2020). Cockpit display graphics symbol detection for software verification using Deep Learning. 2020 International Conference on Data Science and Engineering (ICDSE). https://doi.org/10.1109/icdse50459.2020.9310145
+
+[7] Dongtao, Z., Jie, C., Xing, Y., Hui, S., &amp; Liangliang, S. (2018). Traffic sign detection method of improved SSD based on Deep Learning. 2018 IEEE 4th International Conference on Computer and Communications (ICCC). https://doi.org/10.1109/compcomm.2018.8780999
+
+[8] Wang, R., Xie, G., Chen, J., Ma, X., &amp; Yu, Z. (2014). Traffic sign recognition based on kernel sparse representation. 2014 International Conference on Audio, Language and Image Processing. https://doi.org/10.1109/icalip.2014.7009821
+
+[9] Tang, Y., Zhang, C., Gu, R., Li, P., &amp; Yang, B. (2015). Vehicle detection and recognition for Intelligent Traffic Surveillance System. Multimedia Tools and Applications, 76(4), 5817–5832. https://doi.org/10.1007/s11042-015-2520-x
+
+[10] Zaklouta, F., &amp; Stanciulescu, B. (2014). Real-time traffic sign recognition in three stages. Robotics and Autonomous Systems, 62(1), 16–24. https://doi.org/10.1016/j.robot.2012.07.019
+
+[11] Yu, B., Wang, Y. T., Yao, J. B., &amp; Wang, J. Y. (2016). A comparison of the performance of Ann and SVM for the prediction of traffic accident duration. Neural Network World, 26(3), 271–287. https://doi.org/10.14311/nnw.2016.26.015
+
+[12]  Wang, M., Guo, L., &amp; Chen, W.-Y. (2017). Blink detection using Adaboost and contour circle for fatigue recognition. Computers &amp; Electrical Engineering, 58, 502–512. https://doi.org/10.1016/j.compeleceng.2016.09.008
+
+[13] De Sousa Ribeiro, F., Gong, L., Caliva, F., Swainson, M., Gudmundsson, K., Yu, M., Leontidis, G., Ye, X., &amp; Kollias, S. (2018). An end-to-end deep neural architecture for optical character verification and recognition in retail food packaging. 2018 25th IEEE International Conference on Image Processing (ICIP). https://doi.org/10.1109/icip.2018.8451555
+
+[14] Epshtein, B., Ofek, E., &amp; Wexler, Y. (2010). Detecting text in natural scenes with stroke width transform. 2010 IEEE Computer Society Conference on Computer Vision and Pattern Recognition. https://doi.org/10.1109/cvpr.2010.5540041
+
+[15] Chen, H., Tsai, S. S., Schroth, G., Chen, D. M., Grzeszczuk, R., &amp; Girod, B. (2011). Robust text detection in natural images with edge-enhanced maximally stable extremal regions. 2011 18th IEEE International Conference on Image Processing. https://doi.org/10.1109/icip.2011.6116200
+
+[16] Hinton, G.E., Srivastava, N., Krizhevsky, A., Sutskever, I. and Salakhutdinov, R.R., 2012. Improving neural networks by preventing co-adaptation of feature detectors. arXiv preprint arXiv:1207.0580.
+
+[17] Tanner, M. A., &amp; Wong, W. H. (1987). The calculation of posterior distributions by data augmentation. Journal of the American Statistical Association, 82(398), 528–540. https://doi.org/10.1080/01621459.1987.10478458
+
+[18] Venkateswara, H., Chakraborty, S., &amp; Panchanathan, S. (2017). Deep-learning systems for domain adaptation in Computer Vision: Learning Transferable Feature Representations. IEEE Signal Processing Magazine, 34(6), 117–129. https://doi.org/10.1109/msp.2017.2740460
+
+[19] Shetty, S., Devadiga, A. S., Chakkaravarthy, S. S., Varun Kumar, K. A., Kamalanaban, E., &amp; Visu, P. (2014). Optical character recognition for alphanumerical character verification in video frames. Advances in Intelligent Systems and Computing, 81–87. https://doi.org/10.1007/978-81-322-2126-5_10
+
+[20] Rao, N. V., Sastry, A. S. C. S., Chakravarthy, A. S. N., & Kalyanchakravarthi, P. (2016). OPTICAL CHARACTER RECOGNITION TECHNIQUE ALGORITHMS. Journal of Theoretical & Applied Information Technology, 83(2).
 
 
 
