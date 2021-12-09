@@ -139,8 +139,48 @@ it will be added soon..
 </p>
 
 
+## 3.3 Performance Requirements
 
 
+&nbsp;&nbsp;&nbsp;&nbsp;In order to use the trained model, it is sufficient to use a modern computer. However, in order to complete the training process of the model quickly and smoothly, it is necessary to use a Google Colab working environment or a computer with the minimum system requirements written below.
+
+**OS: Windows 8/Ubuntu 14.04.5 LTS (64 bit is required for all operating systems.)**
+**CPU: Intel® Core ™ i7 7700/AMD Ryzen™ 7 2700**
+**GPU: Nvidia Tesla K20 / Nvidia GeForce RTX 3080**
+**RAM: 16GB DDR4**
+**DISK: SSD is required**
+
+
+## 3.4 Software System Attributes
+
+## 3.4.1. Security Requirements
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;The system will not be used without the permission of the relevant units of TAI. The training process of the model will be done in a closed system so that the model is not manipulated.
+
+
+## 3.4.2. Usability Requirements
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;The system is designed to be used by people who are competent in this area. Users will be able to use the model we will create as a result of the project by integrating it into their own systems.
+
+
+## 3.4.3. Reliability Requirements
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Reliability is one of the key elements of identification systems.  Therefore, artificial intelligence model must be trained and tested with various dataset. Additionally, model performance must be evaluated. We are going to use some performance metrics like accuracy, confusion matrix, precision, recall, f1-score and au-roc.
+
+
+## 3.4.4. Maintainability Requirements
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Artificial intelligence model must be open to changes and updates. In order to increase performance of the model, the training and test datasets can be updated.
+
+
+## 3.4.4. Maintainability Requirements
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Our model will work on all operating systems.
 
 
 
