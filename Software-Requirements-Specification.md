@@ -51,7 +51,18 @@ Software Requirements Specification    --> A document that completely describes 
 
 OCR  -->
 
+## 1.4. References
 
+
+it will be added soon..
+
+
+
+## 1.5. Overview of Document
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Software Requirements Specification document consists of 3 chapters. The first chapter is for the introduction and the main aspects of the project. <p>
+&nbsp;&nbsp;&nbsp;&nbsp;The second chapter, contains a general description of the project. The third chapter, Requirements Specification section, of this document is written primarily for the developers and describes in technical terms the details of the functionality of the product
 
 
 
