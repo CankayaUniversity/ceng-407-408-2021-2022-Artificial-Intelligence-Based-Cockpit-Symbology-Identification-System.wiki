@@ -110,7 +110,9 @@ it will be added soon..
 
 
 
-## 3.2. Functional Requirements (Use Cases)
+## 3.2. Functional Requirements 
+
+## 3.2.1. Use Cases
 
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/Usecase1.PNG">
