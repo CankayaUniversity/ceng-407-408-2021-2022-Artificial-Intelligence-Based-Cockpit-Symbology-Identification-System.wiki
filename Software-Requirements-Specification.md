@@ -87,6 +87,33 @@ it will be added soon..
 &nbsp;&nbsp;&nbsp;&nbsp;There will be one user characteristic in the program we will use. When the engineer in the test unit who will use the program opens the program, the artificial intelligence model that will be made for the design in the cockpit will be run.
 
 
+## 3. Requirements Specifications
+
+## 3.1. External Interface Requirements
+
+## 3.1.1. User Interfaces
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Since this a cockpit symbology identification system to test the system, it should be observed that data on the displays whether are working properly or not. The system provides vital information like airspeed, attitude, slip/skid, altimeter, vertical speed, horizontal situation and turn rate. Any undesirable error on the display should be indicated. However, these interfaces are beyond the scope of this project.
+
+
+## 3.1.2 Hardware Interfaces
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Not applicable
+
+
+## 3.1.3 Software Interfaces
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Programming language python is mainly used for this project. Falcon Bms 4.35 and Microsoft Flight Simulator will be used to collect the dataset. Falcon Bms 4.35 and Microsoft Flight Simulator require windows 7 or above.
+
+
+
+## 3.2. Functional Requirements(Use Cases)
+
+
+
 
 
 
