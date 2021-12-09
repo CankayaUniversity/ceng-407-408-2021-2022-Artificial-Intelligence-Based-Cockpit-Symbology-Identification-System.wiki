@@ -57,7 +57,8 @@ OCR  -->
 
 it will be added soon..
 
-
+&nbsp;&nbsp;&nbsp;&nbsp;[1]"IEEE Recommended Practice for Software Requirements Specifications," in IEEE Std 830-1998 , vol., no., pp.1-40, 20 Oct. 1998, doi: 10.1109/IEEESTD.1998.88286. <p>
+&nbsp;&nbsp;&nbsp;&nbsp;[2] Leffingwell, D., &amp; Widrig, D. (2003). Managing software requirements: A use case approach. Addison-Wesley. <p>
 
 ## 1.5. Overview of Document
 
