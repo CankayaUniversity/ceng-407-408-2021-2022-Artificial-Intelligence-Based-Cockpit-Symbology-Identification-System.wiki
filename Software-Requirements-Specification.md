@@ -24,3 +24,14 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.4. [Maintainability Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Software-Requirements-Specification#maintainability-requirements) <p>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.5. [Availability Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Software-Requirements-Specification#availability-requirements) <p> 
 
+
+
+
+
+## 1. Introduction <p>
+
+## 1.1. Purpose
+
+
+The purpose of this document is to present a detailed description of the Artificial Intelligence Based Cockpit Symbology Identification System, which we are willing to develop. We intend this document to explain the overall aspects of the project, explain the features that are going to be used in the system and what the system will do. This document is intended for both the stakeholders and the devlopers of the system and will be proposed to the Çankaya University.
+
