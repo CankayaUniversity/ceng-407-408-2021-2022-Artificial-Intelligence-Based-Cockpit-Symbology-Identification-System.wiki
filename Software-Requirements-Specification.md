@@ -66,4 +66,27 @@ it will be added soon..
 &nbsp;&nbsp;&nbsp;&nbsp;The second chapter, contains a general description of the project. The third chapter, Requirements Specification section, of this document is written primarily for the developers and describes in technical terms the details of the functionality of the product
 
 
+## 2. Overall Description
+
+## 2.1. Product Perspective
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;In this project, it is planned to define the shapes and characters shown on the Primary Flight Display (PFD) screens located in the cockpit. On the other hand, cockpit images are taken through a simulator and thus tested and the main goal is tried to be achieved.
+
+
+
+## 2.1.1. Development Methodology
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;We are considering using scrum to develop the program we are going to do. In this way, while developing our project day by day, we will also improve the process from the test stage to the construction stage.
+
+
+## 2.2 User Characteristic
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;There will be one user characteristic in the program we will use. When the engineer in the test unit who will use the program opens the program, the artificial intelligence model that will be made for the design in the cockpit will be run.
+
+
+
+
 
