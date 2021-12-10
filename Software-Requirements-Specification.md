@@ -50,7 +50,9 @@
 
 Software Requirements Specification    --> A document that completely describes all of the functions of a proposed system and the constraints under which it must operate. For example, this document.
 
-OCR  -->
+OCR     --> Optical Character Recognition
+
+AUROC   --> Area Under the Receiver Operating Characteristics
 
 ## 1.4. References
 
