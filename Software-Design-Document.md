@@ -72,3 +72,64 @@ As a team, we have shared all the work to be done in order to complete the proje
 ## 2.3. Scenario View
 
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/ScenarioView.png">
+</p>
+
+<br/><br/>
+
+
+## 2.4. Activity Diagram
+
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/activity_diagram.png">
+</p>
+
+<br/><br/>
+
+
+## 2.4. Sequence Diagram
+
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/sequenceDiagram.jpg">
+</p>
+
+<br/><br/>
+
+
+## 3. User Interface Design
+
+
+ &nbsp;&nbsp;&nbsp;&nbsp;* Main Menu
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/menu-1.png">
+</p>
+
+<br/><br/>
+
+
+ &nbsp;&nbsp;&nbsp;&nbsp;*  Image Identification Screen
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/menu2.jpg">
+</p>
+
+<br/><br/>
+
+
+ &nbsp;&nbsp;&nbsp;&nbsp;* Results Screen	
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/menu3.jpg">
+</p>
+
+<br/><br/>
+
+
+## 4. References
+
+[1]https://www.alibabacloud.com/blog/how-to-create-an-effective-technical-architectural-diagram_596100 <p>
+
