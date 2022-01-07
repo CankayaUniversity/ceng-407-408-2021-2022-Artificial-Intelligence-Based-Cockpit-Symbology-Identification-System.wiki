@@ -32,7 +32,7 @@
 
 
  &nbsp;&nbsp;&nbsp;&nbsp;This software system will be an Artificial Intelligence based identification system that aims to detect, identify and label the symbols on the given panel. This system will be designed to be used in the test processes that are done on the cockpit display screens. Main purpose is to detect the minor changes that the human eye can not detect and calculating an error rate. 
- &nbsp;&nbsp;&nbsp;&nbsp;More specifically, the Artficial Intelligence module will compare the wanted symbol depending on the given test case with the symbol that is being shown on the panel after identifying and labeling it. Then it will produce an error rate depending on the overall accuracy. We aim to have less error percentage due to given values on the cockpit panels being very sensitive  and the possibility of the human eye not detecting minor changes being higher and to automate the testing process. The system will contain a database of various panels and will identify the parametes as Airspeed Indicator, Altimeter, Vertical Speed Indicator and etc.  
+ &nbsp;&nbsp;&nbsp;&nbsp;More specifically, the Artificial Intelligence module will compare the wanted symbol depending on the given test case with the symbol that is being shown on the panel after identifying and labeling it. Then it will produce an error rate depending on the overall accuracy. We aim to have less error percentage due to given values on the cockpit panels being very sensitive  and the possibility of the human eye not detecting minor changes being higher and to automate the testing process. The system will contain a database of various panels and will identify the parametes as Airspeed Indicator, Altimeter, Vertical Speed Indicator and etc.  
 
 
 ## 1.3. Glossary
