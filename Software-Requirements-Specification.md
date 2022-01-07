@@ -95,7 +95,7 @@ AUROC   --> Area Under the Receiver Operating Characteristics
 ## 3.1.1. User Interfaces
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Since this a cockpit symbology identification system to test the system, it should be observed that data on the displays whether are working properly or not. The system provides vital information like airspeed, attitude, slip/skid, altimeter, vertical speed, horizontal situation and turn rate. Any undesirable error on the display should be indicated. However, these interfaces are beyond the scope of this project.
+&nbsp;&nbsp;&nbsp;&nbsp;Since this a cockpit symbology identification system to test the system, it should be observed that data on the displays whether are working properly or not. The system provides vital information like airspeed, attitude, slip/skid, altimeter, vertical speed, horizontal situation and turn rate. Any undesirable error on the display should be indicated.
 
 
 ## 3.1.2 Hardware Interfaces
