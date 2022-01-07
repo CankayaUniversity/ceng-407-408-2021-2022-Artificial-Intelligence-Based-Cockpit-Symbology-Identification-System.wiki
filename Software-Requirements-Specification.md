@@ -178,7 +178,7 @@ AUROC   --> Area Under the Receiver Operating Characteristics
 &nbsp;&nbsp;&nbsp;&nbsp;Artificial intelligence model must be open to changes and updates. In order to increase performance of the model, the training and test datasets can be updated.
 
 
-## 3.4.4. Maintainability Requirements
+## 3.4.5. Availability Requirements
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Our model will work on all operating systems.
