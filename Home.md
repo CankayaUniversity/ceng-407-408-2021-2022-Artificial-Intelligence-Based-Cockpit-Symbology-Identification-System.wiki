@@ -5,6 +5,15 @@ Welcome to the ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symb
 
 [Dr. Öğr. Üyesi Gül TOKDEMİR](http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.%C3%96%C4%9Fr.%C3%9CyesiG%C3%BClTOKDEM%C4%B0R.html)
 
+# Pages
+
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Literature-Review)
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Project-Work-Plan)
+* [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Software-Requirements-Specification)
+* [Project Webpage](https://aibcsis.wixsite.com/csis)
+* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Software-Design-Document)
+
+
 # Team Members
 
 * İsmail Emre CANITEZ
