@@ -22,7 +22,7 @@
    6.2 [Graphical User Interface (GUI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#62-graphical-user-interface-gui)<p>
         6.2.1 [Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#621-subfeatures-to-be-tested)<p>
                6.2.1.1 [Test of Buttons (GUI.TB)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6211-test-of-buttons-guitb)<p>
-               6.2.1.2 [Test of Tables (GUI.TT)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6212-test-of-table-guitt)<p>
+               6.2.1.2 [Test of Tables (GUI.TT)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6212-test-of-tables-guitt)<p>
         6.2.2 [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#622-test-cases)<p>
     6.3 [Optical Character Recognition (OCR)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#63-optical-character-recognition-ocr)<p>
         6.3.1 [Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#631-subfeatures-to-be-tested)<p>
