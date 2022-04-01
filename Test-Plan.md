@@ -150,3 +150,31 @@ We must ensure that ORC gives the valid values. For example, speed cannot be big
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/test-cases-623.PNG">
 </p>
+
+## 7. Detailed Test Cases
+
+## 7.1 Identification of The Indicators (AOM.IOI)
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/AOM-IOI.PNG">
+</p>
+
+## 7.2 Test of Buttons (GUI.TB)
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/GUI.TB.PNG">
+
+## 7.3 Test of Tables (GUI.TT)
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/GUI-TT.PNG">
+
+## 7.4 Testing for Original Data (OCR.TOD)
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/OCR-TOD.PNG">
+
+## 7.5 Control of the OCR Model Output (OCR.COMO)
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/OCR-COMO.PNG">
