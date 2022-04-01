@@ -98,3 +98,15 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intellige
 
 [2] CENG408_GROUP17_SDD, JANUARY 7, 2022. Available:
 https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Software-Design-Document
+
+## 6. Test Design Specifications
+
+## 6.1 Accuracy of Models (AOM)
+
+## 6.1.1 Subfeatures To Be Tested
+
+## 6.1.1.1 Identification of the Indicators (AOM.IOI)
+
+We must identify the different indicators on the PFD.
+
+## 6.1.2 Test Cases
