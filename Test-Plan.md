@@ -145,7 +145,7 @@ We must figure out if the data is original.
 
 We must ensure that ORC gives the valid values. For example, speed cannot be bigger than 3000 km/h.
 
-## 6.2.3 Test Cases
+## 6.3.2 Test Cases
 
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/test-cases-623.PNG">
