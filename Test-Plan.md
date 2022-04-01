@@ -48,3 +48,33 @@
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/version-control.PNG">
 </p>
+
+## 1.2 Overview
+
+ Artificial intelligence based cockpit symbology identification system will be tested in terms of accuracy of the model with using different algorithms. 
+
+## 1.3 Scope
+
+This test plan document includes different test cases about artificial intelligence based cockpit symbology identification system.
+
+## 1.4 Terminology
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/terminology.PNG">
+</p>
+
+## 2. Features To Be Tested <p>
+
+This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
+
+## 2.1 Accuracy of Models (AOM)
+
+Artificial intelligence based cockpit symbology identification system can verify indicator on the PFD screen. 
+
+## 2.2 Graphical User Interface (GUI) 
+
+Artificial intelligence based cockpit symbology identification system has a GUI that includes buttons, labels and tables.
+
+## 2.3 Optical Character Recognition (OCR) 
+
+Artificial intelligence based cockpit symbology identification system can read indicator data on the PFD with using OCR.
