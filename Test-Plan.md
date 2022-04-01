@@ -110,3 +110,21 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intellige
 We must identify the different indicators on the PFD.
 
 ## 6.1.2 Test Cases
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/test-cases-612.PNG">
+</p>
+
+## 6.2 Graphical User Interface (GUI)
+
+## 6.2.1 Subfeatures To Be Tested
+
+## 6.2.1.1 Test of Buttons (GUI.TB)
+
+In this module, buttons of the user interface will be tested.
+
+## 6.2.1.2 Test of Tables (GUI.TT)
+
+The user interface has some tables to show data from OCR and to show original data. At this point, these tables will be tested.
+
+## 6.2.2 Test Cases
