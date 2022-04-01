@@ -34,7 +34,7 @@
    7.2 [Test of Buttons (GUI.TB)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#72-test-of-buttons-guitb)<p>
    7.3 [Test of Tables (GUI.TT)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#73-test-of-tables-guitt)<p>
    7.4 [Testing for Original Data (OCR.TOD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#74-testing-for-original-data-ocrtod)<p>
-   7.5 [Control of the OCR Model Output (OCR.COMO](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#75-control-of-the-ocr-model-ocrcomo)<p>
+   7.5 [Control of the OCR Model Output (OCR.COMO](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#75-control-of-the-ocr-model-output-ocrcomo)<p>
 
 
 
