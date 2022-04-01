@@ -92,3 +92,9 @@ Artificial intelligence based cockpit symbology identification system can read i
 ●  90% of the test cases passed <p>
 ●  All High and Medium Priority test cases passed <p>
 
+## 5. References
+[1] CENG408_GROUP17_SRS, JANUARY 7, 2022. Available:
+https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Software-Design-Document <p>
+
+[2] CENG408_GROUP17_SDD, JANUARY 7, 2022. Available:
+https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Software-Design-Document
