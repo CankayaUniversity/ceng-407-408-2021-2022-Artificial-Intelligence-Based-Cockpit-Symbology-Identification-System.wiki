@@ -128,3 +128,25 @@ In this module, buttons of the user interface will be tested.
 The user interface has some tables to show data from OCR and to show original data. At this point, these tables will be tested.
 
 ## 6.2.2 Test Cases
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/test-cases-622.PNG">
+</p>
+
+## 6.3 Optical Character Recognition (OCR)
+
+## 6.3.1 Subfeatures to be tested
+
+## 6.3.1.1Testing for Original Data (OCR.TOD)
+
+We must figure out if the data is original.
+
+## 6.3.1.2 Control of the OCR Model Output (OCR.COMO)
+
+We must ensure that ORC gives the valid values. For example, speed cannot be bigger than 3000 km/h.
+
+## 6.2.3 Test Cases
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/test-cases-623.PNG">
+</p>
