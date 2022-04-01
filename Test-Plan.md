@@ -78,3 +78,17 @@ Artificial intelligence based cockpit symbology identification system has a GUI 
 ## 2.3 Optical Character Recognition (OCR) 
 
 Artificial intelligence based cockpit symbology identification system can read indicator data on the PFD with using OCR.
+
+## 3. Features Not To Be Tested <p>
+
+## 3.1 Location of the Indicator (LOI)
+
+   Artificial intelligence based cockpit symbology identification system can detect location of the indicators on the PFD but accuracy of the obtained locations will not be tested.
+
+## 4. Item Pass Fail Criteria
+ 
+## 4.1 Exit Criteria
+●  100% of the test cases are executed <p>
+●  90% of the test cases passed <p>
+●  All High and Medium Priority test cases passed <p>
+
