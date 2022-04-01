@@ -9,7 +9,7 @@
    2.1 [Accuracy Of Models(AOM)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#21-accuracy-of-models-aom)<p>
    2.2 [Graphical User Interface(GUI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#22-graphical-user-interface-gui)<p>
    2.3 [Optical Character Recognition(OCR)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#23-optical-character-recognition-ocr)<p>
-3. [Features Not To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#3-features-not-to-be-tested)<p>
+3. [Features Not To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#3-features-not-to-be-tested-)<p>
    3.1 [Location Of the Indicator(LOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#31-location-of-the-indicator-loi)<p>
 4. [Item Pass Fail Criteria](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#4-item-pass-fail-criteria)<p>
    4.1 [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#41-exit-criteria)<p>
