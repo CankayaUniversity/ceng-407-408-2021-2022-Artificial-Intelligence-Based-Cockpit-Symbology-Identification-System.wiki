@@ -10,7 +10,7 @@
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/userr_plan_figure1.jpg">
 </p>
 
-Figure 2
+# Figure 2
 
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/ScenarioView.png">
