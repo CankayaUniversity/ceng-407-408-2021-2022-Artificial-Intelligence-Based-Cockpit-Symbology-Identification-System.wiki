@@ -42,27 +42,21 @@
 
 ## 1. Introduction <p>
 
-## 1.1 Version Control 
-
-<p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/version-control.PNG">
-</p>
-
-## 1.2 Overview
+## 1.1 Overview
 
  Artificial intelligence based cockpit symbology identification system will be tested in terms of accuracy of the model with using different algorithms. 
 
-## 1.3 Scope
+## 1.2 Scope
 
 This test plan document includes different test cases about artificial intelligence based cockpit symbology identification system.
 
-## 1.4 Terminology
+## 1.3 Terminology
 
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/terminology.PNG">
 </p>
 
-## 2. Features To Be Tested <p>
+## 2. About this guide <p>
 
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 
