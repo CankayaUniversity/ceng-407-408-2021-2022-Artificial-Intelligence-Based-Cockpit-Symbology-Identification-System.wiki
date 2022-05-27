@@ -193,4 +193,4 @@ We must ensure that ORC gives the valid values. For example, speed cannot be big
 ## 7.6 Control of the OCR Model Output (OCR.COMO)
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/n7-6.PNG">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/m7-6.PNG">
