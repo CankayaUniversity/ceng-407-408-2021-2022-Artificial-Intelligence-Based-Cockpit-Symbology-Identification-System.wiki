@@ -122,7 +122,7 @@ We must predict the name of airplane.
 ## 6.1.2 Test Cases
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/test-cases-612.PNG">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/62.PNG">
 </p>
 
 ## 6.2 Graphical User Interface (GUI)
