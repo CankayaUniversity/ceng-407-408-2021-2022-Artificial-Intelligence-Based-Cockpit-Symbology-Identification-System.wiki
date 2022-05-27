@@ -17,7 +17,9 @@
 6. [Test Design Specifications](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6-test-design-specifications)<p>
    6.1 [Artificial Intelligence Model(AIM)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#61-artificial-intelligence-model-aim)<p>
         6.1.1 [Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#611-subfeatures-to-be-tested)<p>
-               6.1.1.1 [Identification of The Indicators (AOM.IOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6111-identification-of-the-indicators-aomioi)<p>
+               6.1.1.1 [Identification of The Indicators (AIM.IOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6111-identification-of-the-indicators-aimioi)<p>
+               6.1.1.2 [Location of The Indicator (AIM.LOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6111-location-of-the-indicator-aimloi)<p>
+               6.1.1.3 [Prediction of The Airplane(AIM.POA)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6111-prediction-of-the-airplane-aimpoa)<p>
         6.1.2 [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#612-test-cases)<p>
    6.2 [Graphical User Interface (GUI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#62-graphical-user-interface-gui)<p>
         6.2.1 [Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#621-subfeatures-to-be-tested)<p>
@@ -25,16 +27,16 @@
                6.2.1.2 [Test of Tables (GUI.TT)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6212-test-of-tables-guitt)<p>
         6.2.2 [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#622-test-cases)<p>
     6.3 [Optical Character Recognition (OCR)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#63-optical-character-recognition-ocr)<p>
-        6.3.1 [Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#631-subfeatures-to-be-tested)<p>
-               6.3.1.1 [Testing For Original Data (OCR.TOD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6311testing-for-original-data-ocrtod)<p>
-               6.3.1.2 [Control of the OCR Model Output (OCR.COMO)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6312-control-of-the-ocr-model-output-ocrcomo)<p>
+        6.3.1 [Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#631-subfeatures-to-be-tested)<p> 
+               6.3.1.1 [Control of the OCR Model Output (OCR.COMO)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6311-control-of-the-ocr-model-output-ocrcomo)<p>
         6.3.2 [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#632-test-cases)<p>
 7. [Detailed Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#7-detailed-test-cases)<p>
-   7.1 [Identification of the Indicators (AOM.IOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#71-identification-of-the-indicators-aomioi)<p>
-   7.2 [Test of Buttons (GUI.TB)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#72-test-of-buttons-guitb)<p>
-   7.3 [Test of Tables (GUI.TT)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#73-test-of-tables-guitt)<p>
-   7.4 [Testing for Original Data (OCR.TOD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#74-testing-for-original-data-ocrtod)<p>
-   7.5 [Control of the OCR Model Output (OCR.COMO](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#75-control-of-the-ocr-model-output-ocrcomo)<p>
+   7.1 [Identification of the Indicators (AIM.IOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#71-identification-of-the-indicators-aimioi)<p>
+   7.2 [Location of Indicator(AIM.LOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#72-location-of-airplane-aimloi)<p>
+  7.3 [Prediction of Airplane(AIM.LOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#73-prediction-of-airplane-aimpoa)<p>
+   7.4 [Test of Buttons (GUI.TB)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#74-test-of-buttons-guitb)<p>
+   7.5 [Test of Tables (GUI.TT)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#75-test-of-tables-guitt)<p>
+   7.6 [Control of the OCR Model Output (OCR.COMO](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#76-control-of-the-ocr-model-output-ocrcomo)<p>
 
 
 
