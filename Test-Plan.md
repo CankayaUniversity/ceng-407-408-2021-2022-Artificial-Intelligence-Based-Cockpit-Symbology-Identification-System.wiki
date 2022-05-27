@@ -140,7 +140,7 @@ The user interface has some tables to show data from OCR and to show original da
 ## 6.2.2 Test Cases
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/n-6-2-3.PNG">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/test-cases-622.PNG.PNG">
 </p>
 
 ## 6.3 Optical Character Recognition (OCR)
