@@ -158,7 +158,7 @@ We must ensure that ORC gives the valid values. For example, speed cannot be big
 ## 6.3.2 Test Cases
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/test-cases-623.PNG">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/wiki_images/n6-2-3.PNG">
 </p>
 
 ## 7. Detailed Test Cases
