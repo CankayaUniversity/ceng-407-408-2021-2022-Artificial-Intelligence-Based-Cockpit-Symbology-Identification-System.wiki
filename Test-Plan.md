@@ -81,9 +81,9 @@ Artificial intelligence based cockpit symbology identification system can read i
 
 ## 3. Features Not To Be Tested <p>
 
-## 3.1 Location of the Indicator (LOI)
+## 3.1 Testing For Original Data (TOD)
 
-   Artificial intelligence based cockpit symbology identification system can detect location of the indicators on the PFD but accuracy of the obtained locations will not be tested.
+   Data that obtained by OCR will not be compared with original data by Artificial intelligence based cockpit symbology identification system.
 
 ## 4. Item Pass Fail Criteria
  
@@ -101,13 +101,21 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intellige
 
 ## 6. Test Design Specifications
 
-## 6.1 Accuracy of Models (AOM)
+## 6.1 Artificial Intelligence Model (AIM)
 
 ## 6.1.1 Subfeatures To Be Tested
 
-## 6.1.1.1 Identification of the Indicators (AOM.IOI)
+## 6.1.1.1 Identification of the Indicators (AIM.IOI)
 
 We must identify the different indicators on the PFD.
+
+## 6.1.1.2 Location of Indicator (AIM.LOI)
+
+We must detect the location of indicators on the PFD.
+
+## 6.1.1.3 Prediction of Airplane (AIM.POA)
+
+We must predict the name of airplane.
 
 ## 6.1.2 Test Cases
 
