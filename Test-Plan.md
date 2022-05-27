@@ -15,7 +15,7 @@
    4.1 [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#41-exit-criteria)<p>
 5. [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#5-references)<p>
 6. [Test Design Specifications](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6-test-design-specifications)<p>
-   6.1 [Accuracy of The Model(AOM)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#61-accuracy-of-models-aom)<p>
+   6.1 [Artificial Intelligence Model(AIM)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#61-artificial-intelligence-model-aim)<p>
         6.1.1 [Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#611-subfeatures-to-be-tested)<p>
                6.1.1.1 [Identification of The Indicators (AOM.IOI)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#6111-identification-of-the-indicators-aomioi)<p>
         6.1.2 [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Plan#612-test-cases)<p>
