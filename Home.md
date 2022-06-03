@@ -17,7 +17,7 @@ Welcome to the ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symb
 * [Test Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Test-Results)<p>
 * [User Manuel](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/User-Manual)<p>
 * [CENG 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/blob/main/Ceng408_Project_Report.pdf)<p>
-
+* [CENG 408 Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Artificial-Intelligence-Based-Cockpit-Symbology-Identification-System/wiki/Project-Poster)<p>
 
 
 
